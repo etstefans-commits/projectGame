@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/Stefan/Desktop/IT/Visual Studio/Game/Project1/Project1/Content/Images/Gemini_Generated_Image_v13nlzv13nlzv13n.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File>Images/Background.png</File>
+  </DestFiles>
+</SourceFileCollection>
